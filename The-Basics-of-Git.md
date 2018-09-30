@@ -58,10 +58,21 @@ On your keyboard, type `Esc + i` to go into insert mode. Type in your commit mes
 
 ## Push Your Changes
 
-Now for the final step, pushing your changes. Run the following commmand:
+Now for the final step, pushing your changes. Run the following command:
 
 ```$ git push origin master```
 
+You might run into something called a "merge error" which sometimes are a huge headaches, and otherwise they are simple edits. If you get one of these errors, look at it's section under the Advanced Topics Section.
+
+# Advanced Topics
+## Branches
+Git repositories can have multiple "branches". These branches can be developed independently with each other. Here we use them to separate our software between competition years. If you want more info on branches, click [here](https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is). All you need to know is how to switch between branches.
+
+## Merge Conflicts
+
+## Fetching
+
+## Log
 
 
 
