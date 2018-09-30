@@ -1,5 +1,7 @@
 # Getting Set-Up
 
+Go to this [link](https://git-scm.com/downloads) and download the latest version of git for your OS. Click the file you download and follow the prompt. Do not alter the setting.
+
 # Downloading the Repository
 To navigate the repository on your own computer, you need to know a few basic functions of git. To start of, if you want to download the repository, or in git terms: "clone" the repository, use the following commant
 
