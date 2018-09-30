@@ -64,6 +64,14 @@ Now for the final step, pushing your changes. Run the following command:
 
 You might run into something called a "merge error" which sometimes are a huge headaches, and otherwise they are simple edits. If you get one of these errors, look at it's section under the Advanced Topics Section.
 
+## Pulling Changes
+
+If someone makes changes and pushes, then you want to pull their changes. This is very simple. Make sure you are on the same branch as them, and then use the following command:
+
+```$ git pull ```
+
+If you want to pull, you will need to commit your changes (not push). If you see merge conflicts, check the merge conflict sections in the Advance Topics section.
+
 # Advanced Topics
 ## Branches
 Git repositories can have multiple "branches". These branches can be developed independently with each other. Here we use them to separate our software between competition years. If you want more info on branches, click [here](https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is). All you need to know is how to switch between branches. If you want to see the list of branches and what branch you are currently on, use the following command:
@@ -81,6 +89,10 @@ If you want to switch git branches, use the following command:
 That's it!
 
 ## Merge Conflicts
+
+Sometimes you might have made changes in the same file as someone else. Git won't know which one to keep, so it will throw a merge error. If you do, go to the file(s) where the merge conflicts occured, and you will see edits made to the file by git. The start of the merge error will begin with a large number of `<` characters followed by `HEAD`. There will be a set of `=` between the two different versions, and it will end in a load of `>` characters and a strong of letters and numbers. Delete the version that you don't want, and then delete all of the lines inserted by git. That's it! Now push.
+
+If you are still confused, click [here](http://genomewiki.ucsc.edu/index.php/Resolving_merge_conflicts_in_Git).
 
 ## Fetching
 
