@@ -96,8 +96,66 @@ If you are still confused, click [here](http://genomewiki.ucsc.edu/index.php/Res
 
 ## Fetching
 
+Say you messed up, and you want to reset a file. This is where you can use fetching. If you want to replace your changes for a single file, use the following command:
+
+```$ git checkout -- <filename>```
+
+If you want to discard _all_ of your changes, including non pushed commits, use the following commands:
+
+```$ git fetch origin```
+
+and then,
+
+```$ git reset --hard origin/master```
+
 ## Log
 
+The log function is useful if you want to see the commit history of a repository. To see the history, use the following command
+
+```$ git log```
+
+That will look like this:
+
+![git log](https://i.imgur.com/XVcmafH.png)
+
+To exit, type `q`. Sure that's cool, but that looks terrible. Luckily we have a solution. Run the following
+
+```$ git config --global -e```
+
+It should look like this:
+
+![config](https://i.imgur.com/3yNcarE.png)
 
 
+Now copy the following line:
+```
+[alias]
+    logg = log --graph --pretty=tformat:'%Cred%h %Cgreen%cd %C(bold blue)%an%Creset%C(yellow)%d%Creset %s' --date=short --all
+```
+
+Go back to your bash, and type `Esc + i` to start editing. Create a new line, and delete the extra tab. Paste the lines above using `shift-insert` on windows. Your editor should look like this:
+
+![config edited](https://i.imgur.com/ySn5ATe.png)
+
+Now to save and exit, type `Esc + :wq`. From now on, do **not** use `git log` or else it will still look the same. Use the following.
+
+```$ git logg```
+
+It will now look like this:
+
+![git logg](https://i.imgur.com/6i0UWSw.png)
+
+To exit, type `q`. That's it!
+
+# Miscellaneous
+
+## Git GUI
+
+Github comes with a GUI. It can be used to easily view differences between commits. Use the following command:
+
+```$ gitk```
+
+It should look like this:
+
+![gitk](https://i.imgur.com/gQvQY8d.png)
 
