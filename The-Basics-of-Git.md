@@ -66,7 +66,19 @@ You might run into something called a "merge error" which sometimes are a huge h
 
 # Advanced Topics
 ## Branches
-Git repositories can have multiple "branches". These branches can be developed independently with each other. Here we use them to separate our software between competition years. If you want more info on branches, click [here](https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is). All you need to know is how to switch between branches.
+Git repositories can have multiple "branches". These branches can be developed independently with each other. Here we use them to separate our software between competition years. If you want more info on branches, click [here](https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is). All you need to know is how to switch between branches. If you want to see the list of branches and what branch you are currently on, use the following command:
+
+```$ git branch -a```
+
+Your command-line should like this:
+
+![git branch -a](https://i.imgur.com/yLOfRn6.png)
+
+If you want to switch git branches, use the following command:
+
+```$ git checkout <branch_name>```
+
+That's it!
 
 ## Merge Conflicts
 
