@@ -1,0 +1,66 @@
+# Getting Set-Up
+
+# Downloading the Repository
+To navigate the repository on your own computer, you need to know a few basic functions of git. To start of, if you want to download the repository, or in git terms: "clone" the repository, use the following commant
+
+```$ git clone /path/to/repository```
+
+If you're using github, it's really easy to find the link. Go to the repository page, and click the green clone "Clone or download" button. A window will pop up, then click the copy button:
+
+![Directory](https://i.imgur.com/5V8oLro.png)
+
+Run the `git clone` command with the link you copy, and it will begin to download the repository. Once downloaded, you can start making changes.
+
+# Proposing changes
+
+## Staging Changes
+
+Well now you've made your changes, how do you push your changes to the repository? Go to your terminal or go to the git bash and navigate to the directory where you cloned the repository (us the `ls`, `cd` and `pwd` commands if you don't know already). Once you're there, use the following command:
+
+```$ git status```
+
+You will see a list of all your changes, which will look like this: 
+![Git Status](https://i.imgur.com/YRPcFeW.png)
+
+If you are happy with the changes, run the following commands.
+
+```$ git add *```
+
+or 
+
+```$ git add .```
+
+The only difference between the two is that the `.` includes files that start with a `.`. For the most part use the first one. If there is a specific file you want to push, use the following command 
+
+```$ git add filename```
+
+Now your changes are staged, run git status again to see your changes.
+
+![Git Status Staged](https://i.imgur.com/H8rLGJk.png)
+
+## Commiting
+
+Time to commit. There are two ways to commit a file, one is easier while the other gives you more info and lets you add more details. Make sure your message is descriptive enough so anyone who reads it can understand it.
+
+Option 1: 
+```$ git commit -m "enter your commit message here"```
+
+Option 2:
+```$ git commit -a```
+
+If you use option 1, then you're all set. If you used option 2, you'll have to use vim. Don't worry, it's not scary. Your screen should look like this:
+
+![VIM](https://i.imgur.com/fFGffBk.png)
+
+On your keyboard, type `Esc + i` to go into insert mode. Type in your commit message. Once you are done, type the following: `Esc + :wq` and then enter. Now you're all set too!
+
+## Push Your Changes
+
+Now for the final step, pushing your changes. Run the following commmand:
+
+```$ git push origin master```
+
+
+
+
+
