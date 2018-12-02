@@ -1,0 +1,1 @@
+- Engineering Notebook Rules: https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/engineering-notebook-guidelines.pdf
