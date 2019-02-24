@@ -1,2 +1,3 @@
 - Buy goBILDA
 - Use old codebase
+- Get team branded (+ sponsored) safety goggles
